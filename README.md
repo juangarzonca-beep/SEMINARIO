@@ -2,10 +2,11 @@
 
 ## 1. Qué es
 
-Proyecto del Seminario de IA aplicada al ciclo de vida del software (FET). Es una parte pequeña de mi
-proyecto final, la API de la app tipo Uber (Laravel, JWT y PostgreSQL): la función de **registrar
-vehículos** (HU-03), hecha con pruebas primero. No usa Laravel ni base de datos: los vehículos se guardan
-en una lista en memoria, y más adelante esa lista se cambia por PostgreSQL.
+Este repositorio contiene mi **proyecto final integrador** del Seminario de IA aplicada al ciclo de vida
+del software (FET). El proyecto implementa la funcionalidad de **registrar vehículos** (HU-03) para una
+cooperativa de taxis, desarrollada con pruebas primero. El alcance de esta entrega es un componente PHP:
+no incluye una interfaz web, una API Laravel, JWT ni base de datos; los vehículos se guardan en memoria.
+La API y PostgreSQL quedan como posibles ampliaciones futuras.
 
 ### Historia de usuario
 
@@ -154,7 +155,6 @@ Los documentos de cierre se organizaron en [docs/](docs/):
 - [Guía de instalación y ejecución](docs/guia_despliegue.md)
 - [Plan de operación y mantenimiento](docs/plan_operacion.md)
 - [Informe final en Markdown](docs/informe_final_integrador.md)
-- [Guion de sustentación](docs/sustentacion_guion.md)
 
 Estos documentos describen el alcance comprobable del repositorio. No afirman que haya una API, persistencia o despliegue productivo. Los artefactos originales de los primeros módulos y la evidencia de entrevista no se encontraron en el repo; los documentos de cierre se basan en el README, el código, las pruebas y la bitácora.
 
